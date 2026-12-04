@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.caclubindia.com.ico",
     "slug": "c-aclubindia",
     "status": "down",
-    "uptime": "98.48%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "97.79%",
-    "uptimeYear": "98.48%",
+    "uptime": "98.42%",
+    "uptimeDay": "89.01%",
+    "uptimeWeek": "98.43%",
+    "uptimeMonth": "97.43%",
+    "uptimeYear": "98.42%",
     "time": 1394,
     "timeDay": 28,
     "timeWeek": 532,
@@ -38,7 +38,8 @@
       "2026-09-06": 27,
       "2026-11-11": 642,
       "2026-11-10": 325,
-      "2026-12-03": 1
+      "2026-12-04": 36,
+      "2026-12-03": 123
     }
   },
   {
